@@ -18,17 +18,7 @@ Federated learning enables collaborative model training across institutions with
 
 ## Overall Framework
 
-Place the framework figure here after adding the image file to the repository.
-
-```markdown
 ![FedSKD framework](assets/framework.png)
-```
-
-Suggested repository layout for the figure:
-
-```text
-assets/
-└── framework.png
 ```
 
 ## Code Structure
